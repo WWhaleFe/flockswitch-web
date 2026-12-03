@@ -261,6 +261,7 @@ footer .wrap { display: grid; gap: 20px; }
 .panel + .panel { margin-top: 48px; }
 .js .panel + .panel { margin-top: 0; }
 .panel-lead { color: var(--ink-2); max-width: 44em; margin-bottom: 20px; }
+.beta { display: inline-block; margin-left: 6px; font: 500 12px/1.5 var(--mono); color: var(--warn-ink); background: var(--warn-bg); border-radius: 6px; padding: 0 6px; vertical-align: 1px; }
 .screens-label { display: flex; align-items: baseline; gap: 12px; margin-top: 8px; }
 .screens-label + .shots { margin-top: 16px; }
 .shots + .screens-label { margin-top: 32px; }
@@ -286,7 +287,7 @@ footer .wrap { display: grid; gap: 20px; }
   <section class="hero">
     <div class="wrap">
       <div>
-        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Mac · Windows · Linux · Android</p>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Mac · Windows · Linux<span class="beta">베타</span> · Android</p>
         <h1>마우스·키보드 한 벌로 책상&nbsp;위 모든 기기를 오가세요</h1>
         <p class="lead">flockswitch는 커서를 화면 가장자리로 밀거나 로지텍 마우스 버튼 하나를 누르면, 마우스와 키보드가 함께 옆 컴퓨터나 휴대전화로 넘어가는 무료 앱입니다. 운영체제가 달라도 섞어 쓸 수 있어요.</p>
         <div class="actions">
@@ -417,7 +418,7 @@ footer .wrap { display: grid; gap: 20px; }
         </div>
         <div>
           <h3>운영체제를 가리지 않아요</h3>
-          <p>Mac, Windows, Linux, Android가 같은 기능을 씁니다. 컴퓨터 여러 대와 휴대전화를 한 화면처럼 이어 붙여요.</p>
+          <p>Mac, Windows, Linux(베타), Android가 같은 기능을 씁니다. 컴퓨터 여러 대와 휴대전화를 한 화면처럼 이어 붙여요.</p>
         </div>
         <div>
           <h3>내 정보는 내 기기에만</h3>
@@ -437,7 +438,7 @@ footer .wrap { display: grid; gap: 20px; }
         <h2>설정 화면</h2>
         <p>바꾼 내용은 바로 적용됩니다. 컴퓨터는 Mac, Windows, Linux가 같은 설정 창을 쓰고, 안드로이드는 다섯 개 탭으로 나뉘어 있어요.</p>
       </div>
-      <div class="screens-label"><h3>컴퓨터</h3><span class="mono">Mac · Windows · Linux</span></div>
+      <div class="screens-label"><h3>컴퓨터</h3><span class="mono">Mac · Windows · Linux(베타)</span></div>
       <div class="shots wide">
         <figure><img src="img/desktop/1-connect.jpg" alt="컴퓨터 설정 창의 네트워크 연결과 6 × 4 배치 지도 화면" width="1040" height="740" loading="lazy"><figcaption>연결과 배치</figcaption></figure>
         <figure><img src="img/desktop/2-cross.jpg" alt="컴퓨터 설정 창의 넘김 대기 시간과 돌아오기 단축키 화면" width="1040" height="740" loading="lazy"><figcaption>넘기기</figcaption></figure>
@@ -468,7 +469,7 @@ footer .wrap { display: grid; gap: 20px; }
       <div class="tabs" role="tablist" aria-label="운영체제">
         <button class="tab" type="button" role="tab" id="tab-mac" aria-controls="panel-mac" data-os="mac">Mac</button>
         <button class="tab" type="button" role="tab" id="tab-windows" aria-controls="panel-windows" data-os="windows">Windows</button>
-        <button class="tab" type="button" role="tab" id="tab-linux" aria-controls="panel-linux" data-os="linux">Linux</button>
+        <button class="tab" type="button" role="tab" id="tab-linux" aria-controls="panel-linux" data-os="linux">Linux<span class="beta">베타</span></button>
         <button class="tab" type="button" role="tab" id="tab-android" aria-controls="panel-android" data-os="android">Android</button>
       </div>
       <div class="panel" id="panel-mac" role="tabpanel" aria-labelledby="tab-mac">
@@ -574,7 +575,7 @@ footer .wrap { display: grid; gap: 20px; }
         </div>
       </div>
       <div class="panel" id="panel-linux" role="tabpanel" aria-labelledby="tab-linux">
-        <p class="panel-lead">명령 한 줄이면 됩니다. 체크섬이 맞을 때만 설치하고, 이 컴퓨터에 더 필요한 것을 목록으로 보여 준 뒤 한 번 묻습니다. 설치한 뒤에는 앱이 새 버전을 스스로 받아요.</p>
+        <p class="panel-lead"><span class="beta" style="margin:0 6px 0 0">베타</span>리눅스 버전은 아직 베타입니다. 명령 한 줄이면 됩니다. 체크섬이 맞을 때만 설치하고, 이 컴퓨터에 더 필요한 것을 목록으로 보여 준 뒤 한 번 묻습니다. 설치한 뒤에는 앱이 새 버전을 스스로 받아요.</p>
         <div class="need">
           <div>
             <h3>필요한 것</h3>
@@ -717,7 +718,7 @@ footer .wrap { display: grid; gap: 20px; }
         </details>
         <details>
           <summary>리눅스 Wayland에서도 되나요?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-          <p>GNOME Wayland는 보내기와 받기를 모두 지원하며 Ubuntu 26.04에서 확인했습니다. KDE Plasma 등 다른 Wayland 데스크톱은 지금은 받는 쪽(서브)으로만 쓸 수 있어요. 설치 방법의 Linux 탭에 세션별 표가 있습니다.</p>
+          <p>리눅스 버전은 아직 베타입니다. GNOME Wayland는 보내기와 받기를 모두 지원하며 Ubuntu 26.04에서 확인했습니다. KDE Plasma 등 다른 Wayland 데스크톱은 지금은 받는 쪽(서브)으로만 쓸 수 있어요. 설치 방법의 Linux 탭에 세션별 표가 있습니다.</p>
         </details>
         <details>
           <summary>안드로이드에서 접근성 권한은 왜 필요한가요?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -740,7 +741,7 @@ footer .wrap { display: grid; gap: 20px; }
       <a href="https://github.com/WWhaleFe/flockswitch-mac/releases/latest" target="_blank" rel="noopener">Mac</a>
       <a href="https://github.com/WWhaleFe/flockswitch-windows/releases/latest" target="_blank" rel="noopener">Windows</a>
       <a href="https://apps.microsoft.com/detail/9NN9ZLHLGSKN" target="_blank" rel="noopener">Windows (Microsoft Store)</a>
-      <a href="https://github.com/WWhaleFe/flockswitch-linux/releases/latest" target="_blank" rel="noopener">Linux</a>
+      <a href="https://github.com/WWhaleFe/flockswitch-linux/releases/latest" target="_blank" rel="noopener">Linux (베타)</a>
       <a href="https://github.com/WWhaleFe/flockswitch-android/releases/latest" target="_blank" rel="noopener">Android (GitHub)</a>
       <a href="https://wwhalefe.github.io/flockswitch-android/">Android 테스터 모집</a>
     </div>
